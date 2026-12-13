@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+plotly
+geopandas
+pycountry
+kaleido
+jupyter
+ipykernel
