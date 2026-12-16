@@ -73,7 +73,7 @@ Python, Pandas, NumPy, Matplotlib, Plotly, GeoPandas, Pycountry, Jupyter Noteboo
 
 ![HIV Prevalence World Map](visualization/prevalence_map.png)
 
-[Скачать интерактивную карту распространённости ВИЧ](visualization/prevalence_map.html)
+[Открыть интерактивную карту распространённости ВИЧ](https://irina-kurdyukova.github.io/Global_HIV_AIDS_Analysis/visualization/prevalence_map.html)
 
 ### Динамика распространённости ВИЧ по регионам — Top-10
 
@@ -125,7 +125,7 @@ Python, Pandas, NumPy, Matplotlib, Plotly, GeoPandas, Pycountry, Jupyter Noteboo
 
 ![HIV Incidence World Map](visualization/incidence_map1.png)
 
-[Скачать интерактивную карту заболеваемости ВИЧ](visualization/incidence_map1.html)
+[Открыть интерактивную карту заболеваемости ВИЧ](https://irina-kurdyukova.github.io/Global_HIV_AIDS_Analysis/visualization/incidence_map1.html)
 
 ### Динамика заболеваемости ВИЧ по регионам — Top-10
 
@@ -139,7 +139,9 @@ Python, Pandas, NumPy, Matplotlib, Plotly, GeoPandas, Pycountry, Jupyter Noteboo
 
 ![HIV Mortality World Map](visualization/death_map1.png)
 
-[Скачать интерактивную карту смертности от ВИЧ](visualization/death_map1.html)
+[Открыть интерактивную карту смертности от ВИЧ](https://irina-kurdyukova.github.io/Global_HIV_AIDS_Analysis/visualization/death_map1.html)
+
+
 ### Динамика смертности от ВИЧ по регионам — Top-10
 
 ![HIV Mortality by Region](visualization/mortality_regions.png)
